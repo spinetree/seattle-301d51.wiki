@@ -11,8 +11,9 @@ Handlebars
 --------
 http://handlebarsjs.com/
 
-Templating system similar to Liquid. Allows {{variable}} in html templates. Similar to Compass/Jekyll watches a directory and compiles to HTML
+Templating system similar to Liquid. Allows {{variable}} in html templates. Similar to Compass/Jekyll - a listener application watches a directory for files containing template tags and compiles them to HTML.
 
 {{{ }}} to escape things
 
-Uses the idea of context similar to js objects. In fact, everything's just an object.
+Uses the idea of context similar to js objects. In fact, everything's just an object, so can create a context (page ...sorta) and use this.title etc.
+
