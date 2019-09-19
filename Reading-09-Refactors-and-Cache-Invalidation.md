@@ -22,4 +22,15 @@
 
 - do some extra planning. Businesses hate to pay for refactoring. 
 
-## 
+## Functional Programming
+
+- being intentional about ins, outs, scalability of your code
+
+**pure functions** - produce same results given same input
+- don't change any other stuff than what they return (global vars etc.)
+
+**immutability** - function version of working on a branch. Instead of taking a given input and messing with it in place, do all the work on it in the function and return it, so it spends as little time as possible as a not-useful value that is neither input or desired output
+
+**functions as first-class entities** - treat functions like variables, pass them around and let them have a space, not just be random spells cast into the ether.
+
+
