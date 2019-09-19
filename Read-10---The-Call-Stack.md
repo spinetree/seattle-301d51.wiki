@@ -1,4 +1,4 @@
-##The Call Stack
+## The Call Stack
 
 The list of things to do. Javascript's call stack is **synchronous,** meaning things are done one at a time from a queue.
 
