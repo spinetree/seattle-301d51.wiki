@@ -12,4 +12,14 @@
 
 ## Refactors
 
+- think carefully about how many times you're looping through things. Use functions like .has or .get to look up the index of a thing vs. checking every single entry if possible
 
+- abstract out functions in ways that makes them more scalable and easy to read
+
+- return early from functions if possible (input empty, null, invalid etc.) 
+
+- be intentional about writing code that's self documenting - that people can read vs. looking at 12 variables/loops and having to wonder what they all do until reading the next 20 lines
+
+- do some extra planning. Businesses hate to pay for refactoring. 
+
+## 
